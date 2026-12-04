@@ -3,6 +3,6 @@
     <TargetFramework>net10.0</TargetFramework>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="CK.IO.Auth" Version="3.0.0-0.ucc.0.ci.8" />
+    <PackageReference Include="CK.IO.Auth" Version="3.0.0-0.ucc.0.ci.9" />
   </ItemGroup>
 </Project>
