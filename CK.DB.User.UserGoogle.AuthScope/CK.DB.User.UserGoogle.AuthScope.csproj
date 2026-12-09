@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <!-- Tombstone: no assembly, no dependencies. -->
+    <IncludeBuildOutput>false</IncludeBuildOutput>
+    <SuppressDependenciesWhenPacking>true</SuppressDependenciesWhenPacking>
+    <!-- NU5128: the package has no lib/ folder, on purpose. -->
+    <NoWarn>$(NoWarn);NU5128</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Content Include="MSBuild/CK.DB.User.UserGoogle.AuthScope.targets">
+      <Pack>true</Pack>
+      <PackagePath>buildTransitive\CK.DB.User.UserGoogle.AuthScope.targets</PackagePath>
+    </Content>
+  </ItemGroup>
+</Project>
