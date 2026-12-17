@@ -73,13 +73,7 @@
   </PropertyGroup> 
   <Target Name="_FilterDocumentationFiles" AfterTargets="ResolvePackageAssets">
     <ItemGroup>
-      <ReferenceCopyLocalPaths
-        Remove="@(ReferenceCopyLocalPaths)"
-        Condition="
-          $([System.String]::Copy('%(ReferenceCopyLocalPaths.NuGetPackageId)').StartsWith('Microsoft.'))
-          or
-          $([System.String]::Copy('%(ReferenceCopyLocalPaths.NuGetPackageId)').StartsWith('System.'))
-        " />
+      <ReferenceCopyLocalPaths Remove="@(ReferenceCopyLocalPaths)" Condition="           $([System.String]::Copy('%(ReferenceCopyLocalPaths.NuGetPackageId)').StartsWith('Microsoft.'))           or           $([System.String]::Copy('%(ReferenceCopyLocalPaths.NuGetPackageId)').StartsWith('System.'))         " />
     </ItemGroup>
   </Target>
   <!--</CopyDocumentationFiles>-->
