@@ -5,7 +5,7 @@
   </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="CK.IO.Actor" Version="3.0.1-0.immutable-poco.0.ci.11" />
-    <PackageReference Include="CK.SqlServer.Setup.Model" Version="37.0.1-0.immutable-poco.0.ci.7" />
+    <PackageReference Include="CK.SqlServer.Setup.Model" Version="37.0.1-0.immutable-poco.0.ci.8" />
   </ItemGroup>
   <ItemGroup>
     <EmbeddedResource Include="**\*.sql;**\*.tql;**\*.y4" Exclude="bin\**;obj\**;CodeCakeBuilder\**;packages\**;@(EmbeddedResource)" />
