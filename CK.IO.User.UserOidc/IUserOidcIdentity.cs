@@ -8,7 +8,7 @@ namespace CK.IO.User.UserOidc;
 /// is not exposed (an opaque identifier at the provider): an identity is designated by its <see cref="SchemeSuffix"/>
 /// (a user has at most one identity per scheme).
 /// </summary>
-public interface IUserOidcIdentity : IPoco
+public partial interface IUserOidcIdentity : IPoco
 {
     /// <summary>
     /// Gets or sets the suffix of the scheme ("Google" for "Oidc.Google"). Can be empty (the "Oidc" scheme).

@@ -7,6 +7,6 @@ namespace CK.IO.User.UserOidc;
 /// <summary>
 /// Lists the OpenID Connect identities of the current user.
 /// </summary>
-public interface IGetOidcIdentitiesQCommand : ICommand<List<IUserOidcIdentity>>, ICommandAuthNormal
+public partial interface IGetOidcIdentitiesQCommand : ICommand<List<IUserOidcIdentity>>, ICommandAuthNormal
 {
 }

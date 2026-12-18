@@ -7,7 +7,7 @@ namespace CK.DB.User.UserOidc;
 /// Holds information stored for a Oidc user. It is the payload of the "Oidc" login provider: the authentication center
 /// fills it (<see cref="IOidcLoginPayload"/>).
 /// </summary>
-public interface IUserOidcInfo : IPoco, IOidcLoginPayload
+public partial interface IUserOidcInfo : IPoco, IOidcLoginPayload
 {
     /// <summary>
     /// Gets or sets the suffix client scheme.

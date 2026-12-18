@@ -11,7 +11,7 @@ namespace CK.IO.User.UserOidc;
 /// has no other way to log in (no other row in <c>CK.vUserAuthProvider</c>).
 /// </para>
 /// </summary>
-public interface IUnlinkOidcIdentityCommand : ICommand<ICrisBasicCommandResult>, ICommandCurrentCulture, ICommandAuthCritical, ICommandAuthImpersonation
+public partial interface IUnlinkOidcIdentityCommand : ICommand<ICrisBasicCommandResult>, ICommandCurrentCulture, ICommandAuthCritical, ICommandAuthImpersonation
 {
     /// <summary>
     /// Gets or sets the suffix of the scheme of the identity ("Google" for "Oidc.Google"). Can be empty (the "Oidc" scheme).
